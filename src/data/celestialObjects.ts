@@ -1,0 +1,156 @@
+import type { CelestialObjectData } from '@/types/universe';
+
+export const CELESTIAL_OBJECTS: CelestialObjectData[] = [
+  {
+    id: 'milky-way',
+    name: 'Milky Way',
+    shortName: 'Milky Way',
+    category: 'Galaxy',
+    tagline: 'The barred spiral galaxy that hosts the Solar System.',
+    description:
+      'The Milky Way is a barred spiral galaxy roughly 100,000 light-years across. Its barred core is surrounded by spiral arms of stars, gas, and dust. The Sun sits in the Orion Arm, about 26,700 light-years from the center.',
+    distance: '26,700 light-years (to center)',
+    diameter: '~100,000 light-years',
+    composition: 'Stars, gas, dust, dark matter',
+    discovered: '1610 — Galileo Galilei',
+    temperature: '2.7 K (interstellar medium)',
+    facts: [
+      'It contains an estimated 100 to 400 billion stars.',
+      'A supermassive black hole, Sagittarius A*, sits at its center.',
+      'It is on a slow collision course with Andromeda in about 4.5 billion years.',
+    ],
+    cameraPosition: [0, 6.4, 10.5],
+    accent: '#38BDF8',
+  },
+  {
+    id: 'andromeda',
+    name: 'Andromeda',
+    shortName: 'Andromeda',
+    category: 'Galaxy',
+    tagline: 'The nearest large spiral galaxy to the Milky Way.',
+    description:
+      'Andromeda, also known as M31, is a spiral galaxy about 2.54 million light-years away. It is the largest galaxy in the Local Group and is visible to the naked eye from dark skies.',
+    distance: '2.54 million light-years',
+    diameter: '~220,000 light-years',
+    composition: 'Stars, gas, dust, supermassive black hole',
+    discovered: '964 CE — Abd al-Rahman al-Sufi',
+    temperature: 'Stellar populations: 4,000–10,000 K',
+    facts: [
+      'It contains roughly one trillion stars, more than the Milky Way.',
+      'Its central black hole has about 100 million solar masses.',
+      'It is approaching the Milky Way at about 110 km/s.',
+    ],
+    cameraPosition: [0, 7.4, 11.5],
+    accent: '#818CF8',
+  },
+  {
+    id: 'nebula',
+    name: 'Orion Nebula',
+    shortName: 'Nebula',
+    category: 'Nebula',
+    tagline: 'A stellar nursery glowing in ionized gas and dust.',
+    description:
+      'The Orion Nebula is a massive cloud of gas and dust where new stars are forming. Ultraviolet light from young, hot stars ionizes the hydrogen, making the cloud glow. It is one of the brightest nebulae in Earth\u2019s sky.',
+    distance: '1,344 light-years',
+    diameter: '~24 light-years',
+    composition: 'Hydrogen, helium, oxygen, dust',
+    discovered: '1610 — Nicolas-Claude Fabri de Peiresc',
+    temperature: '~10,000 K (ionized gas)',
+    facts: [
+      'It is part of the larger Orion Molecular Cloud Complex.',
+      'More than 700 stars are forming inside the nebula.',
+      'Dust lanes and glowing gas create its layered, cloud-like shape.',
+    ],
+    cameraPosition: [0, 2.2, 10.6],
+    accent: '#818CF8',
+  },
+  {
+    id: 'black-hole',
+    name: 'Sagittarius A*',
+    shortName: 'Black Hole',
+    category: 'Black Hole',
+    tagline: 'The supermassive black hole at the heart of the Milky Way.',
+    description:
+      'Sagittarius A* is the supermassive black hole at the center of our galaxy. Its gravity is so strong that nothing, not even light, escapes from inside its event horizon. Matter spiraling inward heats up and glows in a bright accretion disk.',
+    distance: '26,700 light-years',
+    diameter: 'Event horizon ~24 million km',
+    composition: 'Singularity, hot plasma accretion disk',
+    discovered: '1974 — Bruce Balick & Robert Brown',
+    temperature: 'Accretion disk ~10¹⁰ K',
+    facts: [
+      'It has a mass of about 4.3 million Suns.',
+      'The Event Horizon Telescope imaged its shadow in 2022.',
+      'Material in the accretion disk can move near the speed of light.',
+    ],
+    cameraPosition: [0, 3.4, 8.6],
+    accent: '#38BDF8',
+  },
+  {
+    id: 'asteroid',
+    name: 'Ceres',
+    shortName: 'Asteroid',
+    category: 'Asteroid',
+    tagline: 'The largest object in the asteroid belt.',
+    description:
+      'Ceres is a dwarf planet and the largest object in the main asteroid belt between Mars and Jupiter. Its rocky, cratered surface holds water ice and clay minerals, and bright salt deposits appear in some craters.',
+    distance: '413 million km from the Sun',
+    diameter: '939 km',
+    composition: 'Rock, water ice, clay minerals',
+    discovered: '1801 — Giuseppe Piazzi',
+    temperature: '-105 °C (average)',
+    facts: [
+      'Ceres makes up about one third of the asteroid belt\u2019s total mass.',
+      'It may hold more fresh water than all of Earth\u2019s rivers and lakes.',
+      'Dawn became the first spacecraft to orbit it in 2015.',
+    ],
+    cameraPosition: [0, 1.4, 5.2],
+    accent: '#94A3B8',
+  },
+  {
+    id: 'comet',
+    name: 'Halley\u2019s Comet',
+    shortName: 'Comet',
+    category: 'Comet',
+    tagline: 'An icy visitor with a glowing coma and ion tail.',
+    description:
+      'Halley\u2019s Comet is a periodic comet that returns to the inner Solar System about every 76 years. Heat from the Sun vaporizes its ice, releasing gas and dust that form a glowing coma and a long tail pointing away from the Sun.',
+    distance: 'Perihelion 87.8 million km',
+    diameter: '~11 km (nucleus)',
+    composition: 'Water ice, dust, carbon dioxide',
+    discovered: '1705 — Edmond Halley (orbit)',
+    temperature: '-70 °C (active surface)',
+    facts: [
+      'It last appeared in 1986 and will return in 2061.',
+      'Its ion tail can stretch more than 100 million km.',
+      'It is the source of the Orionid and Eta Aquariid meteor showers.',
+    ],
+    cameraPosition: [2.2, 2.4, 11.2],
+    accent: '#38BDF8',
+  },
+  {
+    id: 'luna',
+    name: 'Luna',
+    shortName: 'Moon',
+    category: 'Moon',
+    tagline: 'A heavily cratered world shaped by impacts.',
+    description:
+      'Luna is a close-up model of Earth\u2019s Moon. Its surface is covered with impact craters, dark basaltic plains called maria, and bright highland terrain. With almost no atmosphere, its surface is exposed to space weathering.',
+    distance: '384,400 km from Earth',
+    diameter: '3,474 km',
+    composition: 'Silicate rock, regolith, iron core',
+    discovered: 'Known since prehistory',
+    temperature: '-173 °C to 127 °C',
+    facts: [
+      'The dark maria are ancient lava plains.',
+      'Its far side has far fewer maria than the near side.',
+      'The Moon has no global magnetic field today.',
+    ],
+    cameraPosition: [0, 1.2, 4.8],
+    accent: '#CBD5E1',
+  },
+];
+
+export function getCelestialObject(id: string | null | undefined): CelestialObjectData | undefined {
+  if (!id) return undefined;
+  return CELESTIAL_OBJECTS.find((o) => o.id === id);
+}

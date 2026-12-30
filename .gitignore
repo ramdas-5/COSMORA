@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+
+# Next.js
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# Deployment
+.vercel
+
+# Local env files
+.env
+.env*.local
+
+# Unoptimized source models (only the optimized files in public/models are deployed)
+src/components3d/3d models/
+
+# Local debug artifacts
+cdp_*.cjs
+cdp_shot_out.png
+shot_check.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
